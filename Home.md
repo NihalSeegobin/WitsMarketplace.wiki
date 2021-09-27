@@ -1,4 +1,4 @@
-Welcome to the WitsMarketplace wiki!
+# Documenting Architecture Views
 
 ![Activity Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/ActivityDiagramApp.drawio.png)
 
