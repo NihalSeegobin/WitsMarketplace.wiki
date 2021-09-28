@@ -28,3 +28,6 @@
 ![State Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/state_diagram.drawio.png)
 
 ### In the state diagram we see that we first see the login page where we can navigate to registration page if you have not registered and if you have registered you can login. After a successful login you can go to the home page where you can see the items. You can either add the items to cart or to favorites.    
+
+## Deployment Diagram
+![Deployment Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/deploymenty_Diagram.drawio.png)
