@@ -8,6 +8,7 @@
 ## Component Diagram
 ![Component Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/ComponentDiagram.drawio.png)
 
+### The components shows that you open the app and browse the items, the items are from the product database component and are brought to the front through queries and requests. Adding items to cart and favorites also sends the items to the database components.
 
 ## Sequence Diagram
 ![Sequence Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/SequenceDiagram%20.drawio.png)
