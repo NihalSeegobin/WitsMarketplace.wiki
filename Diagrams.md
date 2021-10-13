@@ -8,10 +8,10 @@
 ## Component Diagram
 ![Component Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/ComponentDiagram.drawio.png)
 
-### The components shows that you open the app and browse the items, the items are from the product database component and are brought to the front through queries and requests. Adding items to cart and favorites also sends the items to the database components.
-
+### The components shows that you open the app and browse the items, the items are from the product database component and are brought to the front through queries and requests. Adding items to cart and favorites also sends the items to the database component.
 ## Sequence Diagram
 ![Sequence Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/SequenceDiagram.drawio.png)
+### A user can be able to login or register, depending on whether they are a verified user already or not. Necessary validations are done to identify the user. After a user has been verified, is then redirected to the Homepage where they will be able to see items that are on sale. A user can be able to add items to cart and also to favorite, when they are satisfied they can then proceed to completing a purchase, where they will be required to enter their preferred address.  
 
 
 ## Use Case Diagram
