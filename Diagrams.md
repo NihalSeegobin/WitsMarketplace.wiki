@@ -30,7 +30,7 @@
 
 
 ## Deployment Diagram
-![Deployment Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/deploymenty_Diagram.drawio.png)
+![Deployment Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/deploymenty_Diagram_new.drawio.png)
 
 
 ## Use Case Diagram
