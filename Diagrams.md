@@ -1,5 +1,7 @@
 # Documenting Architecture Views
 
+#Logical View
+
 ## State Diagram
 ![State Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/state_diagram.drawio.png)
 
@@ -11,6 +13,7 @@
 
 ### The following classes can be found in the app. A product class which has a name, price, picture and a description which are all saved as strings. A user which is has a name, surname, email, date of birth, and password. The registration class has all the user properties while login has only email and password from user. Modal class, cart class and favorite class all have product class. 
 
+#Development View
 
 ## Component Diagram
 ![Component Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/ComponentDiagram_new.drawio.png)
@@ -18,8 +21,9 @@
 ### The components shows that you open the app and browse the items, the items are from the product database component and are brought to the front through queries and requests. Adding items to cart and favorites also sends the items to the database component.
 
 
+
 ## Activity Diagram
-![Activity Diagram](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/ActivityDiagramApp.drawio.png)
+![Activity Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/ActivityDiagram_new.drawio.png)
 
 ### Activity diagram show that if you are a new member you are taken to the registration page where you enter all the required details, they are then verified and you are taken to the home page. If verification fails you go back to registration page. Else you can login if you already have an account. From the landing page you can view particular items, add them to cart, view more details on the item and/or add it to favorites. You can also search for a specific item if found it will show if not it takes you back to home page. You can also logout from the home page.
 
