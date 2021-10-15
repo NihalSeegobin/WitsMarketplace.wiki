@@ -43,7 +43,7 @@
 ![Deployment Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/deploymenty_Diagram_new.drawio.png)
 
 
-## Use Case Diagram (Sitlabutla waiting)
-![Use Case](https://github.com/Fankholor/WitsMarketplace/blob/Diagrams/Diagram_Pictures/UseCase.jpeg)
+## Use Case Diagram
+![Use Case](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/usecase_diagram_new.drawio.png)
 
 ### A user can do the following: they can register a page in the app, they can login once registered, view items, view more items of a specific category, add items to cart, search items and add items to favorites.
