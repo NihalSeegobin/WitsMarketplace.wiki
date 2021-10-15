@@ -42,6 +42,9 @@
 ## Deployment Diagram
 ![Deployment Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/deploymenty_Diagram_new.drawio.png)
 
+### The interface queries data from the server, where the sever is connected to apache and my_sql database. The server fetches the data from the databases and returns it back to the interface then display it.
+
+
 
 ## Use Case Diagram
 ![Use Case](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/usecase_diagram_new.drawio.png)
