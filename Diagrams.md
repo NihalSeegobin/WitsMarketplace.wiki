@@ -3,7 +3,7 @@
 # Logical View
 
 ## State Diagram
-![State Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/state_diagram.drawio.png)
+![State Diagram](https://github.com/NihalSeegobin/WitsMarketplace/blob/Diagrams/Diagram_Pictures/state_diagram_new.drawio.png)
 
 ### In the state diagram we see that we first see the login page where we can navigate to registration page if you have not registered and if you have registered you can login. After a successful login you can go to the home page where you can see the items. You can either add the items to cart or to favorites.  
 
